@@ -1,8 +1,8 @@
 cask "chesswiz" do
-  version "1.0.0-beta.4"
-  sha256 "73c586b55802ce3d800c7e32df561620130bdf494c911207bd3a6ab6457976de"
+  version "1.0.0-beta.5"
+  sha256 "5bff49ed09a829e350faa99026d3530cc8643d96ce86d84e29fbc5df7c1918bd"
 
-  url "https://github.com/m1k3hub/chesswiz/releases/download/v#{version}/Chesswiz-1.0-beta4-macos-universal.dmg",
+  url "https://github.com/m1k3hub/chesswiz/releases/download/v#{version}/Chesswiz-1.0-beta5-macos-universal.dmg",
       verified: "github.com/m1k3hub/chesswiz/"
   name "Chesswiz"
   desc "Free offline chess database, unlimited Stockfish Game Review, and study assistant"
